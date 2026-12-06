@@ -21,7 +21,7 @@
     "@babel/eslint-parser": "^7.21.8",
     "chalk": "^4.1.2",
     "ember-cli-deploy-plugin": "^0.2.9",
-    "glob": "^10.2.6",
+    "glob": "^14.0.6",
     "rsvp": "^4.8.5"
   },
   "devDependencies": {
@@ -38,7 +38,7 @@
     "eslint-plugin-ember": "^11.8.0",
     "eslint-plugin-node": "^11.1.0",
     "github": "^14.0.0",
-    "glob": "^10.2.6",
+    "glob": "^14.0.6",
     "loader.js": "^4.7.0",
     "mocha": "^6.2.3",
     "release-it": "~14.14.3",
